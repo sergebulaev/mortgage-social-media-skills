@@ -1,4 +1,4 @@
-# Mortgage social media post ideas (120)
+# Mortgage social media post ideas (160)
 
 Ideas for loan officers and mortgage brokers, grouped by pillar, each with a
 first line you can adapt. None states a payment, a down payment amount, a
@@ -14,6 +14,7 @@ Contents
 - Myths (81-95)
 - Realtor and builder partners (96-108)
 - Local, people and proof (109-120)
+- Month by month (121-160)
 
 ## Rates and the market (1-20)
 
@@ -155,3 +156,46 @@ Contents
 118. Years in the business or loans closed, only from facts.md with a source.
 119. Your favorite local business partner (inspector, title office) with their okay.
 120. Year in review: your own numbers from facts.md, nothing estimated.
+
+## Month by month (121-160)
+
+121. January: the new conforming loan limits take effect today; what changes for jumbo-size loans. (FHFA)
+122. January: your Form 1098 is on its way; what the mortgage interest statement shows and where to find it.
+123. January: the year's first Fed meeting, and why the Rate Desk posts the day after without a prediction. (FOMC date)
+124. January: "new year, credit check-up": how to pull your free reports at AnnualCreditReport.com.
+125. February: W-2s are in hand; the pre-approval document list, starting with this year's tax forms.
+126. February: buying with a partner; how two incomes and two credit files are reviewed (no family-status targeting).
+127. February: Presidents' Day office hours and how a federal holiday shifts the closing calendar. (holidays)
+128. March: open-house season starts; why agents ask for a pre-approval letter before the first showing.
+129. March: tax refunds land; how lenders look at a refund that just went into savings.
+130. March: spring credit clean-up before pre-approval: balances, autopay, old disputes.
+131. April: Fair Housing Month; what the Equal Housing line at the bottom of every post means.
+132. April: tax day week; self-employed buyers, filed returns and why lenders ask for IRS transcripts.
+133. April: Financial Literacy Month; a five-term glossary card for first-time buyers.
+134. April: filed a tax extension? What it means for a pre-approval this spring.
+135. May: Military Appreciation Month; the VA Certificate of Eligibility in plain words (no government-affiliation wording).
+136. May: Memorial Day weekend closings; which days the title office and the lender are closed. (holidays)
+137. May: graduation season; first jobs, offer letters and how lenders count a new salary.
+138. June: National Homeownership Month; one first-time buyer question answered each week of the month.
+139. June: hurricane season opens; homeowners insurance, escrow and why the binder comes before closing.
+140. June: school's out and leases end; lining up a closing date with your move-out date.
+141. July: Independence Day week; the survey and the closing schedule around the holiday. (PMMS, holidays)
+142. July: mid-year rate review; six months of Thursday readings on one card. (PMMS)
+143. July: summer closings at month's end; how prepaid interest shows up on your Closing Disclosure.
+144. August: back-to-school moves; timing a closing around the first day of school with your agent.
+145. August: appraisers are busy; what happens between the appraisal order and the report.
+146. August: peak storm season; flood zones, flood insurance and when a lender requires it. (FEMA flood map)
+147. September: National Preparedness Month; a document go-bag with your deed, policy and mortgage statement.
+148. September: after Labor Day the fall market starts; what changes for buyers after the summer rush.
+149. September: the Fed's fall meeting; why the next Thursday survey says more than the headline. (FOMC date, PMMS)
+150. October: Cybersecurity Awareness Month; what a wire fraud email looks like and the phone call that stops it.
+151. October: closing before the holidays; the contract-to-keys timeline if you start the search now.
+152. October: Fire Prevention Week; your homeowners policy, its renewal date and how escrow pays it.
+153. November: Veterans Day; VA loan facts straight from the VA's own pages, with the link. (VA)
+154. November: FHFA publishes next year's conforming limits; what the baseline and the high-cost ceiling mean. (FHFA)
+155. November: Black Friday store cards; why new credit before closing can reopen your file.
+156. November: FHA limits follow FHFA's; where to look up your county's FHA limit. (HUD)
+157. December: the year-end closing calendar; the days lenders, title and county offices are closed. (holidays)
+158. December: cash gifts over the holidays; why a gift toward a home needs a letter before it's deposited.
+159. December: the year's last Thursday readings and the full-year PMMS chart on one card. (PMMS)
+160. December: the folder to keep from a closing this year: Closing Disclosure, deed, policy; ask your tax preparer about the rest.

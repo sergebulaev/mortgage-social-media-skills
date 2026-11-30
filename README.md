@@ -72,7 +72,7 @@ A rate card the Rate Desk made from the Freddie Mac survey of November 19, 2026,
 
 ### What should mortgage loan officers and mortgage brokers post on social media?
 
-Posts that start from data your clients care about: this week's rate post (Thursday, Freddie Mac PMMS), the yearly loan-limit post. Add rates and the market, first-time buyers, loan types explained, process, documents and credit. The skill has 120 post ideas and a calendar for the year.
+Posts that start from data your clients care about: this week's rate post (Thursday, Freddie Mac PMMS), the yearly loan-limit post. Add rates and the market, first-time buyers, loan types explained, process, documents and credit. The skill has 160 post ideas and a calendar for the year.
 
 ### What rules apply to mortgage loan officer social media posts?
 
@@ -177,16 +177,16 @@ ideas, lessons, consent. Plain markdown. Keep it private.
 
 **Dates and data in December:** Year-end closings and holiday closing calendars; tax documents to keep; new limits on Jan 1.
 
-- Rates moved but your plan didn't: why a pre-approval is still the first step.
-- How the 10-year Treasury and mortgage rates relate, no forecast.
-- Rate shopping: why several quotes in a short window count as one inquiry for most scoring models.
-- "Renting while saving": five documents to start collecting now.
-- Earnest money vs down payment.
-- Homebuyer education classes in your area (dates from the class provider).
-- FHA loans: insured by the government, made by lenders like us.
-- Condo financing: why the building matters too.
-- Refinance: rate-and-term vs cash-out, in plain words.
-- "Which loan is right for me?" A decision card with questions, not answers.
+- "Days on market in <ZIP> this month" with your partner agent. (realtor.com CSV)
+- "What changed since last week" thread for X and Threads. (PMMS)
+- Reverse mortgages: what they are and who should talk to a counselor first (HUD-approved counseling).
+- Manufactured homes: what lenders need.
+- Wire fraud warning: never trust new wiring instructions by email.
+- "VA loans are only for first-time buyers."
+- December: the year-end closing calendar; the days lenders, title and county offices are closed. (holidays)
+- December: cash gifts over the holidays; why a gift toward a home needs a letter before it's deposited.
+- December: the year's last Thursday readings and the full-year PMMS chart on one card. (PMMS)
+- December: the folder to keep from a closing this year: Closing Disclosure, deed, policy; ask your tax preparer about the rest.
 
 All 100+ ideas: `references/post-ideas.md`. Dates for the year: `references/calendar.md`.
 <!-- post-ideas:end -->
