@@ -31,6 +31,7 @@ DATE_BITS = [
     re.compile(r"\b\d{1,2}(?::\d{2})?\s?(?:am|pm)\b|\b\d{1,2}(?::\d{2})?\s?(?:a\.m\.|p\.m\.)", re.I),
     re.compile(r"\b\d{1,3}:\d{1,3}(?:[-\u2013]\d{1,3})?\b"),  # clock times and scripture references (Psalm 119:105)
     re.compile(r"\b(?:de\s+)?\d{1,2}\s+de\s+[a-záéíóú]+", re.I),
+    re.compile(r"\bForms?\s+\d{3,4}\b"),  # a form's name (Form 1098), not a figure
 ]
 
 

@@ -11,7 +11,7 @@ Contents
 ## Every week
 
 - **Thursday:** Freddie Mac PMMS at 12:00 ET -> the Rate Desk post
-  (Wednesday in a Thanksgiving or holiday week).
+  (Wednesday when a U.S. holiday falls on that Thursday).
 - **Monday or Tuesday:** an education post (myth, document, process step).
 - **Weekend:** open houses with realtor partners (LinkedIn on Friday).
 
@@ -19,7 +19,7 @@ Contents
 
 | Month | Hooks |
 |---|---|
-| January | New conforming loan limits take effect (Jan 1); "new year, credit check-up"; Form 1098 mortgage interest statements arrive (by Jan 31) |
+| January | New conforming loan limits take effect (Jan 1); "new year, credit check-up"; Form 1098 mortgage interest statements arrive (due Jan 31, or the next business day when that is a weekend: Feb 1 in 2027) |
 | February | Tax documents for pre-approval; Valentine's "buying with a partner" (no family-status targeting) |
 | March | Spring market starts; pre-approval before open-house season |
 | April | Fair Housing Month (April); tax day (April 15): self-employed buyers and tax returns |

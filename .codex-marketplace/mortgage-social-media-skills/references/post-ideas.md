@@ -37,7 +37,7 @@ Contents
 17. When the survey is published (Thursday noon ET) and why you post it then.
 18. Rate shopping: why several quotes in a short window count as one inquiry for most scoring models.
 19. "What changed since last week" thread for X and Threads. (PMMS)
-20. Holiday week: survey moves to Wednesday, your office hours. (PMMS, holidays)
+20. Thursday holiday: the survey moves to Wednesday, your office hours. (PMMS, holidays)
 
 ## First-time buyers (21-40)
 

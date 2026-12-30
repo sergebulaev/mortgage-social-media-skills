@@ -27,6 +27,11 @@ picture, and drafts in Publora. One signature move: Thursday Rate Desk.
 4. **A draft, not a post.** Publora draft with the card attached; scheduling
    only after a yes to a read-back (`references/publishing.md`).
 
+## Keys
+
+API keys are optional and live in environment variables or `.env`. No skill here
+asks for a key in the chat, repeats one or writes one into a file.
+
 ## Shared references
 
 - `references/sources.md`, `references/calendar.md`, `references/post-ideas.md`

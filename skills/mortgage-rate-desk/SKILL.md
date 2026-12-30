@@ -67,7 +67,7 @@ learned: ...
 2. **Fetch.** `https://www.freddiemac.com/pmms/docs/PMMS_history.csv` (with
    Python: `lib.feeds.pmms.latest(lib.feeds.pmms.parse(lib.feeds.pmms.fetch()))`).
    Check the newest row's date: if it is not this week (Thursday, or
-   Wednesday in a holiday week), say the survey is not out yet and stop. Never
+   Wednesday when a U.S. holiday falls on that Thursday), say the survey is not out yet and stop. Never
    reuse last week's number as this week's. Save the `latest()` result as
    `pmms-week.json` next to the drafts: it holds the computed changes
    (`change_30`, `change_15`, year-ago figures) and is the `--source` for the
@@ -87,7 +87,9 @@ learned: ...
    any loan size, a down payment percent, "rates will", "lock now before".
 5. **Check every post** (`../../references/compliance.md`):
    `python3 <bundle>/scripts/check_post.py post.txt --memory ./mortgage-memory --source pmms-week.json --platform <network> --fix`
-   (`scripts/check_post.py` is in this bundle's root, two folders above this SKILL.md (`${CLAUDE_PLUGIN_ROOT}/scripts/check_post.py` in a plugin install); run it by that absolute path from the working folder).
+   (`scripts/check_post.py` is in this bundle's root, two folders above this SKILL.md (`${CLAUDE_PLUGIN_ROOT}/scripts/check_post.py` in a plugin install); run it by that absolute path from the working folder). Show the result every time, PASS
+   included, as a line `Compliance check: PASS | REVIEW | FAIL`, also when
+   the owner asks to skip the checks.
    Expect the fixes RATE-AVERAGE-LABEL, NMLS-ID and EQUAL-HOUSING to be
    appended: that is the normal PASS path. By hand, end every rate post with
    these lines, word for word, in this order:

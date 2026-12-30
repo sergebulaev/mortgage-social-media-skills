@@ -171,22 +171,22 @@ profile (city, ZIPs, state, NMLS IDs, licensed states, the Equal Housing line), 
 ideas, lessons, consent. Plain markdown. Keep it private.
 
 <!-- post-ideas:start (maintained upstream, regenerated from the bundle data) -->
-## Post ideas for December 2026
+## Post ideas for January 2027
 
 10 of this month's mortgage social media post ideas. Each is a starting line: the skill fills it with the month's data, writes it in your voice and checks it before it becomes a draft.
 
-**Dates and data in December:** Year-end closings and holiday closing calendars; tax documents to keep; new limits on Jan 1.
+**Dates and data in January:** New conforming loan limits take effect (Jan 1); "new year, credit check-up"; Form 1098 mortgage interest statements arrive (due Jan 31, or the next business day when that is a weekend: Feb 1 in 2027).
 
-- "Days on market in <ZIP> this month" with your partner agent. (realtor.com CSV)
-- "What changed since last week" thread for X and Threads. (PMMS)
-- Reverse mortgages: what they are and who should talk to a counselor first (HUD-approved counseling).
-- Manufactured homes: what lenders need.
-- Wire fraud warning: never trust new wiring instructions by email.
-- "VA loans are only for first-time buyers."
-- December: the year-end closing calendar; the days lenders, title and county offices are closed. (holidays)
-- December: cash gifts over the holidays; why a gift toward a home needs a letter before it's deposited.
-- December: the year's last Thursday readings and the full-year PMMS chart on one card. (PMMS)
-- December: the folder to keep from a closing this year: Closing Disclosure, deed, policy; ask your tax preparer about the rest.
+- The 15-year vs 30-year gap this week, in plain words. (PMMS)
+- Down payment help programs in your state (name the agency; no amounts unless quoted from it).
+- What lenders look at: income, assets, credit, debts, the home.
+- The Loan Estimate, line by line, in a carousel.
+- "Which loan is right for me?" A decision card with questions, not answers.
+- Why we ask for that bank statement again.
+- January: the new conforming loan limits take effect today; what changes for jumbo-size loans. (FHFA)
+- January: your Form 1098 is on its way; what the mortgage interest statement shows and where to find it.
+- January: the year's first Fed meeting, and why the Rate Desk posts the day after without a prediction. (FOMC date)
+- January: "new year, credit check-up": how to pull your free reports at AnnualCreditReport.com.
 
 All 100+ ideas: `references/post-ideas.md`. Dates for the year: `references/calendar.md`.
 <!-- post-ideas:end -->

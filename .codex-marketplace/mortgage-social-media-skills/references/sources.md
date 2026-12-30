@@ -16,7 +16,8 @@ Contents
 ## Freddie Mac PMMS (weekly, automatic)
 
 - **What:** Primary Mortgage Market Survey, average 30-year and 15-year fixed
-  rates, published Thursdays at 12:00 ET (Wednesday in a holiday week).
+  rates, published Thursdays at 12:00 ET (Wednesday when
+  a U.S. holiday falls on that Thursday).
 - **URL:** `https://www.freddiemac.com/pmms/docs/PMMS_history.csv`
   (full history CSV, free, no key; HTTP 200 on 2026-11-19). Page:
   `https://www.freddiemac.com/pmms`.
