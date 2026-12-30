@@ -31,6 +31,7 @@ NATIVE = {"stat": "stat-card", "table": "table-card", "checklist": "checklist-ca
 POST_CARD_MAX = 900
 QUOTE_MAX = 280
 NAME_MAX = 60
+TABLE_CELL_MAX = 24
 
 
 def _clip(text: str, limit: int) -> str:
@@ -73,7 +74,11 @@ ALIASES = {"table-card": {"header": "columns"},
 
 
 def _native_slots(spec: dict, template: dict, *, business_name: str = "", handle: str = "") -> Optional[dict]:
-    """Fill a native template's slots by name; None if a required one is missing."""
+    """Fill a native template's slots by name; None if a required one is missing
+    or a table cell is too long."""
+    if template.get("id") == "table-card" and any(
+            len(str(c).strip()) > TABLE_CELL_MAX for r in [spec.get("header") or [], *spec.get("rows", [])] for c in r):
+        return None  # Pixfaro answers 400: the plain card shows the whole text instead
     slots: dict[str, Any] = {}
     flat = {k: v for k, v in spec.items() if k != "kind"}
     if "items" in flat:

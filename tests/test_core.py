@@ -272,6 +272,9 @@ class Cards(unittest.TestCase):
         t = cards.plan_render({"kind": "table", "title": "T", "header": ["A", "B"], "rows": [["1", "2"]]}, cat,
                               business_name="X")
         self.assertEqual((t["template"], t["slots"]["columns"], t["slots"]["rows"]), ("table-card", "A|B", "1|2"))
+        long = cards.plan_render({"kind": "table", "title": "T", "header": ["A", "B"], "rows": [["1", "x" * 25]]},
+                                 cat, business_name="X")
+        self.assertEqual((long["template"], long["fallback"]), ("post-card", True))  # Pixfaro refuses the cell
         e = cards.plan_render({"kind": "event", "title": "Open house", "when": "Sat", "where": "12 Elm"}, cat,
                               business_name="X")
         self.assertEqual((e["template"], e["slots"]["date"], e["slots"]["place"]), ("event-card", "Sat", "12 Elm"))
