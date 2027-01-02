@@ -106,6 +106,9 @@ def load_profile(root: Path) -> dict:
 
 
 def parse_entries(text: str) -> list[dict]:
+    """Entries of a ledger. Comments are left out: the example in a new
+    consent.md is not a consent."""
+    text = re.sub(r"<!--.*?(?:-->|\Z)", "", text, flags=re.S)
     out = []
     marks = list(ENTRY.finditer(text))
     for i, m in enumerate(marks):

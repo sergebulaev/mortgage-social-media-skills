@@ -32,6 +32,7 @@ DATE_BITS = [
     re.compile(r"\b\d{1,3}:\d{1,3}(?:[-\u2013]\d{1,3})?\b"),  # clock times and scripture references (Psalm 119:105)
     re.compile(r"\b(?:de\s+)?\d{1,2}\s+de\s+[a-záéíóú]+", re.I),
     re.compile(r"\bForms?\s+\d{3,4}\b"),  # a form's name (Form 1098), not a figure
+    re.compile(r"\b(?:94\d|10[4-9]\d|1120)(?:-[A-Z]{1,4}\b|s\b)"),  # tax forms by number alone: 1099-NEC, 1120-S, 1099s
 ]
 
 

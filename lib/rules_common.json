@@ -33,7 +33,7 @@
       "level": "flag",
       "title": "Partner, gifted or paid mention without a disclosure",
       "if_any": [
-        "\\b(in partnership with|sponsored by|thanks to our partner|gifted by|courtesy of)\\b"
+        "\\b(in partnership with|sponsored by|thanks to our partner|gifted by|courtesy of(?! NDMC\\b))\\b"
       ],
       "unless_any": [
         "#ad\\b",
